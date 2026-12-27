@@ -9676,5 +9676,33 @@
       "winners": 9
     },
     "source": "https://signalfire85.tistory.com/277"
+  },
+  {
+    "round": 347,
+    "date": "2026-12-24",
+    "first": {
+      "group": 5,
+      "digits": [
+        3,
+        2,
+        9,
+        7,
+        8,
+        6
+      ],
+      "winners": 2
+    },
+    "bonus": {
+      "digits": [
+        0,
+        8,
+        0,
+        0,
+        7,
+        7
+      ],
+      "winners": 1
+    },
+    "source": "https://signalfire85.tistory.com/277"
   }
 ]
